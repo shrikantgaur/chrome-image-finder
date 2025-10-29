@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  background: #f9fafb;
+  color: #111827;
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background: #f3f4f6;
+}

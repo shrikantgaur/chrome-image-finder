@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Inspector</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="title">Image Inspector</div>
+      <div class="controls">
+        <button id="scanImages" class="btn">Scan Page</button>
+        <button id="clearImages" class="btn ghost">Clear Scan</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="status" class="muted">Press "Scan Page" to detect images.</div>
+      <div class="table-wrap">
+        <table id="imageTable">
+          <thead>
+            <tr>
+              <th>Preview</th>
+              <th>URL</th>
+              <th>Alt</th>
+              <th>Rendered</th>
+              <th>R. Ratio</th>
+              <th>Intrinsic</th>
+              <th>I. Ratio</th>
+              <th>File Size</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
