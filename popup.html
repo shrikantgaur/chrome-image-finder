@@ -1,43 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Image Inspector</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="popup.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Finder</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <div class="app">
     <header class="header">
-      <div class="title">Image Inspector</div>
+      <div class="title">
+        <i class="fas fa-image"></i> Image Finder
+      </div>
       <div class="controls">
-        <button id="scanImages" class="btn">Scan Page</button>
-        <button id="clearImages" class="btn ghost">Clear Scan</button>
+        <button id="scanImages" class="btn"><i class="fas fa-magnifying-glass"></i> Scan</button>
+        <button id="clearImages" class="btn ghost"><i class="fas fa-trash"></i> Clear</button>
+        <button id="toggleTheme" class="btn ghost" title="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
       </div>
     </header>
 
-    <main>
-      <div id="status" class="muted">Press "Scan Page" to detect images.</div>
-      <div class="table-wrap">
-        <table id="imageTable">
-          <thead>
-            <tr>
-              <th>Preview</th>
-              <th>URL</th>
-              <th>Alt</th>
-              <th>Rendered</th>
-              <th>R. Ratio</th>
-              <th>Intrinsic</th>
-              <th>I. Ratio</th>
-              <th>File Size</th>
-            </tr>
-          </thead>
-          <tbody></tbody>
-        </table>
-      </div>
-    </main>
+    <div id="status" class="muted">Press "Scan" to detect images.</div>
+
+    <div id="stats" class="card muted">
+      Total Images: 0 | Avg Size: 0 kB | Largest: — × — px
+    </div>
+
+    <div class="table-wrap">
+      <table id="imageTable">
+        <thead>
+          <tr>
+            <th data-key="src"><i class="fas fa-image"></i> Preview</th>
+            <th data-key="src"><i class="fas fa-link"></i> URL</th>
+            <th data-key="alt"><i class="fas fa-font"></i> Alt</th>
+            <th data-key="renderedWidth"><i class="fas fa-arrows-alt-h"></i> Rendered</th>
+            <th data-key="renderedRatio"><i class="fas fa-expand"></i> R. Ratio</th>
+            <th data-key="intrinsicWidth"><i class="fas fa-expand-arrows-alt"></i> Intrinsic</th>
+            <th data-key="intrinsicRatio"><i class="fas fa-compress-arrows-alt"></i> I. Ratio</th>
+            <th data-key="size"><i class="fas fa-hdd"></i> File Size</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
   </div>
   <script src="popup.js"></script>
 </body>
+
 </html>
